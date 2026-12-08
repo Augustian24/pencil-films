@@ -1,0 +1,14 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Pencil Films",
+  "title": "Loose Thread",
+  "prompt": {
+    "format": "16:9 pencil animation, about 16 seconds",
+    "scene": "A character spots a loose thread and gives it a little tug.",
+    "drawing": "Use graphite contours and light paper grain. Keep the thread visible against the paper.",
+    "motion": "Let the thread pull back. Hold on the reaction before the final gag.",
+    "ending": "Hold the end title long enough to read, then close with a circular iris.",
+    "audio": "Time small sound effects to the tugs and the reaction."
+  }
+}
