@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "pencil-films",
+  "title": "Pencil Films",
+  "status": "published",
+  "group": "Films",
+  "category": "Pencil animation",
+  "medium": "Python · Frame animation",
+  "description": "Short comedies drawn in pencil.",
+  "aspect": [
+    960,
+    540
+  ],
+  "cover": {
+    "example": "loose-thread"
+  },
+  "examples": [
+    {
+      "id": "loose-thread",
+      "note": "A loose thread has a mind of its own. The film runs for 16 seconds."
+    },
+    {
+      "id": "make-a-wish",
+      "note": "A birthday candle gets a turn to blow back."
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 # Pencil Films
 
-An innocrafted codes taste skill by [@Augustbuilds](https://x.com/Augustbuilds).
+An [innocrafted codes](https://github.com/Augustian24/innocrafted-codes) design skill by [@Augustbuilds](https://x.com/Augustbuilds).
 
 Make short graphite comedies with expressive character acting, paper texture and a readable visual gag.
 
-## Use the flavour
+## Use the skill
 
 Give your coding assistant [SKILL.md](SKILL.md) when starting a scene. To use the flavour in a chat, copy the [example JSON](examples/loose-thread/loose-thread.json) and replace the title and scene with your idea.
 
