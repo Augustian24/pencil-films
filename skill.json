@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/skill.schema.json",
+  "$schema": "https://codes.innocrafted.com/schema/skill.schema.json",
   "id": "pencil-films",
   "title": "Pencil Films",
   "status": "published",
@@ -17,11 +17,21 @@
   "examples": [
     {
       "id": "loose-thread",
-      "note": "A loose thread has a mind of its own. The film runs for 16 seconds."
+      "note": "A loose thread has a mind of its own. The film runs for 16 seconds.",
+      "render": {
+        "cwd": "source/loose-thread",
+        "run": "python3 score.py && python3 film.py",
+        "output": "../Loose-Thread-4K.mp4"
+      }
     },
     {
       "id": "make-a-wish",
-      "note": "A birthday candle gets a turn to blow back."
+      "note": "A birthday candle gets a turn to blow back.",
+      "render": {
+        "cwd": "source/make-a-wish",
+        "run": "python3 score.py && python3 film.py",
+        "output": "../Make-A-Wish-4K.mp4"
+      }
     }
   ]
 }

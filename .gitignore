@@ -1,6 +1,9 @@
-.DS_Store
+node_modules/
+dist/
+renders/
+out/
 __pycache__/
 .venv/
 *.pyc
 score.wav
-Loose-Thread-4K.mp4
+.DS_Store
