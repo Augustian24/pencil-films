@@ -41,7 +41,7 @@ circular iris.
 | `python3 film.py board sheet.png` | A contact sheet of key frames, for checking timing |
 | `python3 ../endings/endings.py` | Adds the illustrated end title and iris to a finished short |
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../pencil-films --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../pencil-films --list`.
 
 ## Use the skill
 
